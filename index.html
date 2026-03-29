@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumping Balls Animation</title>
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stage">
+        <h1 class="title">Click a ball to freeze time</h1>
+
+        <div class="ball-container">
+            <!-- Ball One -->
+            <div class="ball-wrapper">
+                <input type="checkbox" id="stop-ball-1" class="toggle">
+                <label for="stop-ball-1" class="ball ball-blue"></label>
+                <div class="shadow"></div>
+            </div>
+
+            <!-- Ball Two -->
+            <div class="ball-wrapper">
+                <input type="checkbox" id="stop-ball-2" class="toggle">
+                <label for="stop-ball-2" class="ball ball-red"></label>
+                <div class="shadow"></div>
+            </div>
+        </div>
+        
+        <p class="instruction">Refresh the page to restart the jumps!</p>
+    </div>
+
+</body>
+</html>
